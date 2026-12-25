@@ -104,11 +104,11 @@ i18n
               },
               {
                 title: 'Veloe',
-                description: 'App for the Veloe toll and parking tag: IPVA, licensing and fine payments, statements, tag management and the Veloe benefits club. Worked on it at Compass UOL.',
+                description: 'App for the Veloe toll and parking tag: IPVA, licensing and fine payments, statements, tag management and the Veloe benefits club. Native Android and iOS app with a Flutter module. Worked on it at Compass UOL.',
               },
               {
                 title: 'HubHouse',
-                description: 'Complete mobile real estate platform for buying, selling, and renting properties. Advanced search with filters, virtual tour, real-time chat with realtors, favorite saving, and new property notifications.',
+                description: 'App for construction company customers: technical support tickets, property documents, payments, post-sale journey, maintenance manual, handover inspection and notices. A freelance project I built entirely, 100% in Flutter; today it carries on with the company owner.',
               },
               {
                 title: 'Sports Management App',
@@ -252,11 +252,11 @@ i18n
               },
               {
                 title: 'Veloe',
-                description: 'App da tag de pedágio e estacionamento Veloe: pagamento de IPVA, licenciamento e multas, extratos, gestão de tags e clube de vantagens. Atuei nele na Compass UOL.',
+                description: 'App da tag de pedágio e estacionamento Veloe: pagamento de IPVA, licenciamento e multas, extratos, gestão de tags e clube de vantagens. App nativo Android e iOS com módulo em Flutter. Atuei nele na Compass UOL.',
               },
               {
                 title: 'HubHouse',
-                description: 'Plataforma imobiliária mobile completa para compra, venda e aluguel de imóveis. Busca avançada com filtros, tour virtual, chat em tempo real com corretores, salvamento de favoritos e notificações de novos imóveis.',
+                description: 'App para clientes de construtoras: chamados de assistência técnica, documentos do imóvel, pagamentos, jornada pós-venda, manual de manutenção, vistoria de entrega e avisos. Projeto freelance feito totalmente por mim, 100% em Flutter; hoje segue com o dono da empresa.',
               },
               {
                 title: 'App de Gestão Esportiva',
