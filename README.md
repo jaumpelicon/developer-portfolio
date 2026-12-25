@@ -9,10 +9,10 @@ Este repositório contém o código-fonte do meu portfólio pessoal, que também
 Este portfólio não é apenas uma lista de projetos; é um projeto em si. O design foi cuidadosamente planejado no Figma e implementado do zero para demonstrar minhas competências em todo o ciclo de vida do desenvolvimento de front-end, desde a concepção da UI/UX até o deploy.
 
 ### Destaques do Projeto:
+*   **Carreira como partida:** lobby, histórico de partidas com patentes próprias, arsenal de habilidades e seleção de agente para os projetos (teclas 1 a 4).
 *   **Nome em 3D:** as letras caem, quicam e reagem ao cursor, e o ponto final pode ser solto pela tela.
-*   **Tipografia cinética:** títulos que ganham peso, largura e volume.
-*   **Projetos:** galeria 3D arrastável e lista com prévia que segue o cursor.
-*   **Conquistas:** seis escondidas pelo site, com um modo dourado para quem encontrar todas.
+*   **HUD:** cursor em mira, mapa tático em WebGL e tipografia cinética.
+*   **Conquistas:** seis escondidas pelo site, com o Modo Radiante para quem encontrar todas.
 *   **Português e inglês, tema claro e escuro**, com respeito à preferência de movimento reduzido.
 
 ## 🛠️ Tecnologias Utilizadas

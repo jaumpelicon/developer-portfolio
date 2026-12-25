@@ -27,7 +27,7 @@ function Row({ items, speed }: { items: string[]; speed: number }) {
             {items.map((item) => (
               <span key={item} className="marquee-item flex items-center">
                 {item}
-                <span className="mx-[0.45em] size-[0.22em] rotate-45 bg-accent" />
+                <span className="mx-[0.5em] size-[0.3em] rotate-45 bg-current opacity-50" />
               </span>
             ))}
           </span>
@@ -37,16 +37,17 @@ function Row({ items, speed }: { items: string[]; speed: number }) {
   )
 }
 
+/** Duas fitas cruzadas, como as de uma cena de partida. */
 export function Marquee({ items }: { items: string[] }) {
   const half = Math.ceil(items.length / 2)
   return (
-    <div
-      role="img"
-      aria-label={items.join(', ')}
-      className="border-y border-rule py-8 text-[clamp(2rem,5vw,4.25rem)] font-light leading-tight text-mute md:py-12"
-    >
-      <Row items={items.slice(0, half)} speed={-2} />
-      <Row items={items.slice(half)} speed={2} />
+    <div role="img" aria-label={items.join(', ')} className="relative overflow-hidden py-14 text-[clamp(1.5rem,3.5vw,2.75rem)] font-extrabold uppercase italic leading-none">
+      <div className="-mx-4 -rotate-2 bg-accent py-4 text-paper">
+        <Row items={items.slice(0, half)} speed={-2} />
+      </div>
+      <div className="-mx-4 mt-2 rotate-1 border-y border-rule bg-card py-4 text-ink">
+        <Row items={items.slice(half)} speed={2} />
+      </div>
     </div>
   )
 }

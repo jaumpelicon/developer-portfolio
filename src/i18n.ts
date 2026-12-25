@@ -21,11 +21,11 @@ i18n
         translation: {
           ui: {
             timeline: [
-              { place: 'UFMS', role: 'B.Sc. in Computer Science', period: '2018 – 2022' },
-              { place: 'Jera Software', role: 'Fullstack Developer', period: 'Jul 2021 – Apr 2023' },
-              { place: 'Compass UOL', role: 'Mobile Developer', period: 'May 2023 – Feb 2024' },
-              { place: 'Kobe', role: 'Fullstack Developer, e-commerce', period: 'Feb 2024 – Jan 2025' },
-              { place: 'CI&T', role: 'Senior Software Engineer, Mobile', period: 'Feb 2025 – present' },
+              { place: 'UFMS', role: 'B.Sc. Computer Science', period: '2018 – 2022', rank: 'Recruit', note: 'Where it all started. Member of the Tutorial Education Program (PET): research, teaching and outreach.' },
+              { place: 'Jera Software', role: 'Android, then Fullstack Developer', period: 'Jul 2020 – Apr 2023', rank: 'Agent', note: 'End-to-end products: Flutter, Kotlin and Swift apps, Ruby on Rails back end and Vue.js web.' },
+              { place: 'Compass UOL', role: 'Mobile Developer', period: 'May 2023 – Feb 2024', rank: 'Veteran', note: 'Flutter with native integrations, GraphQL, Clean Architecture, BLoC, Atomic Design and unit tests.' },
+              { place: 'Kobe', role: 'Fullstack Developer, e-commerce', period: 'Feb 2024 – Jan 2025', rank: 'Elite', note: 'Multi-tenant e-commerce on VTEX, Shopify and Magento: many stores and brands, one code base. Vivara app.' },
+              { place: 'CI&T', role: 'Senior Software Engineer, Mobile', period: 'Feb 2025 – present', rank: 'Legend', note: 'Promoted to Senior in under a year. Technical leadership, mentoring, code reviews and architecture decisions.' },
             ],
             phone: 'Phone', location: 'Location', sending: 'Sending...',
             sent: 'Message sent successfully! 🎉', failed: 'Could not send the message. Please try again.',
@@ -34,11 +34,14 @@ i18n
             sphere: '3D gallery', list: 'List', drag: 'Drag to spin', store: 'App Store', code: 'GitHub', previous: 'Previous', next: 'Next',
             theme: 'Toggle theme', language: 'Mudar para português', top: 'Back to top',
             dot: 'Release the full stop', catch: 'Catch the full stop',
-            trophies: 'Achievements', unlocked: 'Achievement unlocked', hint: 'There are {{count}} hidden achievements here. Unlock all of them for the golden mode.', gold: 'Golden mode unlocked!',
+            trophies: 'Achievements', unlocked: 'Achievement unlocked', hint: 'There are {{count}} hidden achievements here. Unlock all of them for the golden mode.', gold: 'Radiant mode unlocked!',
+            kicker: { about: 'Player profile', skills: 'Loadout', projects: 'Agent select', contact: 'Join the squad' },
+            play: 'Start match', queue: 'In queue: open to freelance and full-time', motto: 'Better than yesterday, worse than tomorrow.', history: 'Match history', current: 'Live match', lock: 'Lock in', select: 'Choose your agent (keys 1 to 4)', commerce: 'E-commerce', ai: 'AI', medals: 'Medals', english: 'English B2',
+            medalList: ['MBA Full-stack Software Engineering, Rocketseat (2024 – 2025)', 'AI Fluency: Framework & Foundations', 'Claude 101', 'National meeting of the Tutorial Education Program (PET)'],
             achievements: {
               explorer: { title: 'Explorer', hint: 'Reach the end of the site' },
-              dot: { title: 'Full stop', hint: 'Catch the bouncing dot' },
-              curator: { title: 'Curator', hint: 'Look at every project' },
+              dot: { title: 'Headshot', hint: 'Hit the bouncing dot' },
+              curator: { title: 'Ace', hint: 'Check every agent and drop' },
               polyglot: { title: 'Polyglot', hint: 'Switch the language' },
               daynight: { title: 'Day and night', hint: 'Switch the theme' },
               contact: { title: 'Let\'s talk', hint: 'Copy my email' }
@@ -54,7 +57,7 @@ i18n
           hero: {
             greeting: 'Hello, I am',
             name: 'João Carlos Peliçon Ramos',
-            title: 'Mobile Developer',
+            title: 'Senior Mobile Engineer',
             specialization: 'specialized in',
             tech: 'Flutter | Android | iOS',
             description: 'I build exceptional mobile applications using Flutter, Kotlin, and Swift. Passionate about clean code, scalable architecture, and delivering innovative solutions.',
@@ -63,7 +66,7 @@ i18n
           about: {
             title: 'About Me',
             subtitle: 'Passionate about creating mobile apps that make a difference',
-            description1: 'With over 6 years of experience in mobile development, I have had the privilege of working with companies like CI&T, Compass UOL, and Jera Software, delivering scalable and high-quality applications. My journey began with Computer Science at UFMS and evolved into a passion for creating seamless and high-performance mobile applications.',
+            description1: 'With over 6 years in mobile development, I am a Senior Mobile Engineer at CI&T, after Jera Software, Compass UOL and Kobe, delivering scalable, high-quality apps. My journey began with Computer Science at UFMS (2018 to 2022), continued with a Full-stack Software Engineering MBA at Rocketseat and turned into a passion for seamless, high-performance mobile applications.',
             description2: 'I specialize in Flutter, Kotlin, and Swift, with solid experience in clean architecture, state management with Bloc, integration with REST and GraphQL APIs, and CI/CD. Flexible and adaptable, I have worked with various technologies such as React, Ruby on Rails, Node, Vue.js, I am always ready and love challenges, I get excited about learning new technologies to deliver the most innovative solutions.',
             traits: ['Proactive', 'Collaborative', 'Adaptable', 'Resilient'],
             features: [
@@ -114,7 +117,9 @@ i18n
               {
                 title: 'Ticketing System',
                 description: 'Platform for selling and validating event tickets. Dynamic QR Code, offline validation, access control, real-time reports, and integration with payment gateways.',
-              }
+              },
+              { title: 'Prudential Seguros', description: 'Official app for Prudential Brazil customers: policy and coverage details, beneficiaries, payments, statements and claims, all in one place.' },
+              { title: 'Vivara', description: 'Official app of Vivara, a reference jewelry brand: browse collections and gift options and buy rings, necklaces, bracelets, watches and earrings. Worked on it at Kobe.' }
             ]
           },
           skills: {
@@ -155,7 +160,7 @@ i18n
               description: 'Currently available for freelance projects and full-time opportunities. If you have a project in mind or just want to talk about mobile technology, I would love to hear from you.',
               followMe: 'Follow me'
             },
-            footer: '© 2025 João Carlos Peliçon Ramos. Developed with ❤️ using React and Tailwind CSS.'
+            footer: '© 2026 João Carlos Peliçon Ramos. Developed with ❤️ using React and Tailwind CSS.'
           }
         }
       },
@@ -163,11 +168,11 @@ i18n
         translation: {
           ui: {
             timeline: [
-              { place: 'UFMS', role: 'Faculdade: Ciência da Computação', period: '2018 – 2022' },
-              { place: 'Jera Software', role: 'Desenvolvedor Fullstack', period: 'jul 2021 – abr 2023' },
-              { place: 'Compass UOL', role: 'Desenvolvedor Mobile', period: 'mai 2023 – fev 2024' },
-              { place: 'Kobe', role: 'Desenvolvedor Fullstack, e-commerce', period: 'fev 2024 – jan 2025' },
-              { place: 'CI&T', role: 'Engenheiro de Software Sênior, Mobile', period: 'fev 2025 – atual' },
+              { place: 'UFMS', role: 'Faculdade: Ciência da Computação', period: '2018 – 2022', rank: 'Recruta', note: 'Onde tudo começou. Membro do Programa de Educação Tutorial (PET): pesquisa, ensino e extensão.' },
+              { place: 'Jera Software', role: 'Android e depois Fullstack', period: 'jul 2020 – abr 2023', rank: 'Agente', note: 'Produtos de ponta a ponta: apps em Flutter, Kotlin e Swift, back-end em Ruby on Rails e web em Vue.js.' },
+              { place: 'Compass UOL', role: 'Desenvolvedor Mobile', period: 'mai 2023 – fev 2024', rank: 'Veterano', note: 'Flutter com integrações nativas, GraphQL, Clean Architecture, BLoC, Atomic Design e testes unitários.' },
+              { place: 'Kobe', role: 'Desenvolvedor Fullstack, e-commerce', period: 'fev 2024 – jan 2025', rank: 'Elite', note: 'E-commerce multi-tenant em VTEX, Shopify e Magento: várias lojas e marcas numa só base de código. App da Vivara.' },
+              { place: 'CI&T', role: 'Engenheiro de Software Sênior, Mobile', period: 'fev 2025 – atual', rank: 'Lenda', note: 'Promovido a Sênior em menos de um ano. Liderança técnica, mentoria, code reviews e decisões de arquitetura.' },
             ],
             phone: 'Telefone', location: 'Localização', sending: 'Enviando...',
             sent: 'Mensagem enviada com sucesso! 🎉', failed: 'Erro ao enviar mensagem. Tente novamente.',
@@ -176,11 +181,14 @@ i18n
             sphere: 'Galeria 3D', list: 'Lista', drag: 'Arraste para girar', store: 'App Store', code: 'GitHub', previous: 'Anterior', next: 'Próximo',
             theme: 'Alternar tema', language: 'Switch to English', top: 'Voltar ao topo',
             dot: 'Soltar o ponto final', catch: 'Pegar o ponto final',
-            trophies: 'Conquistas', unlocked: 'Conquista desbloqueada', hint: 'Há {{count}} conquistas escondidas aqui. Desbloqueie todas para ganhar o modo dourado.', gold: 'Modo dourado liberado!',
+            trophies: 'Conquistas', unlocked: 'Conquista desbloqueada', hint: 'Há {{count}} conquistas escondidas aqui. Desbloqueie todas para ganhar o modo dourado.', gold: 'Modo Radiante liberado!',
+            kicker: { about: 'Perfil do jogador', skills: 'Arsenal', projects: 'Seleção de agente', contact: 'Chama pro squad' },
+            play: 'Iniciar partida', queue: 'Na fila: aberto a freelas e full-time', motto: 'Melhor do que ontem, pior do que amanhã.', history: 'Histórico de partidas', current: 'Partida em andamento', lock: 'Travar', select: 'Escolha seu agente (teclas 1 a 4)', commerce: 'E-commerce', ai: 'IA', medals: 'Medalhas', english: 'Inglês B2',
+            medalList: ['MBA em Engenharia de Software Full-stack, Rocketseat (2024 – 2025)', 'AI Fluency: Framework & Foundations', 'Claude 101', 'Encontro Nacional do Programa de Educação Tutorial (PET)'],
             achievements: {
               explorer: { title: 'Explorador', hint: 'Chegue ao fim do site' },
-              dot: { title: 'Ponto final', hint: 'Pegue o ponto que quica' },
-              curator: { title: 'Curador', hint: 'Veja todos os projetos' },
+              dot: { title: 'Headshot', hint: 'Acerte o ponto que quica' },
+              curator: { title: 'Ace', hint: 'Confira todos os agentes e drops' },
               polyglot: { title: 'Poliglota', hint: 'Troque o idioma' },
               daynight: { title: 'Dia e noite', hint: 'Troque o tema' },
               contact: { title: 'Vamos conversar', hint: 'Copie meu email' }
@@ -196,7 +204,7 @@ i18n
           hero: {
             greeting: 'Olá, eu sou',
             name: 'João Carlos Peliçon Ramos',
-            title: 'Desenvolvedor Mobile',
+            title: 'Engenheiro Mobile Sênior',
             specialization: 'especializado em',
             tech: 'Flutter | Android | iOS',
             description: 'Construo aplicativos móveis excepcionais usando Flutter, Kotlin e Swift. Apaixonado por código limpo, arquitetura escalável e entrega de soluções inovadoras.',
@@ -205,7 +213,7 @@ i18n
           about: {
             title: 'Sobre Mim',
             subtitle: 'Apaixonado por criar aplicativos mobile que fazem a diferença',
-            description1: 'Com mais de 6 anos de experiência em desenvolvimento mobile, tive o privilégio de trabalhar com empresas como CI&T, Compass UOL e Jera Software, entregando aplicativos escaláveis e de alta qualidade. Minha jornada começou com Ciência da Computação na UFMS e evoluiu para uma paixão por criar aplicações móveis seamless e performáticas.',
+            description1: 'Com mais de 6 anos de experiência em desenvolvimento mobile, hoje sou Engenheiro de Software Sênior na CI&T, depois de passar por Jera Software, Compass UOL e Kobe, entregando aplicativos escaláveis e de alta qualidade. Minha jornada começou na faculdade de Ciência da Computação na UFMS (2018 a 2022), seguiu com um MBA em Engenharia de Software Full-stack na Rocketseat e virou paixão por criar aplicações móveis fluidas e performáticas.',
             description2: 'Sou especialista em Flutter, Kotlin e Swift, com experiência sólida em arquitetura limpa, gerenciamento de estado com Bloc, integração com APIs REST e GraphQL, e CI/CD. Flexível e adaptável, já trabalhei com diversas tecnologias como react, ruby on rails, node, vue.js, estou sempre pronto e adoro desafios, me empolgo em aprender novas tecnologias para entregar as soluções mais inovadoras.',
             traits: ['Proativo', 'Colaborativo', 'Adaptável', 'Resiliente'],
             features: [
@@ -256,7 +264,9 @@ i18n
               {
                 title: 'Sistema de Ingressos',
                 description: 'Plataforma de venda e validação de ingressos para eventos. QR Code dinâmico, validação offline, controle de acesso, relatórios em tempo real e integração com gateways de pagamento.',
-              }
+              },
+              { title: 'Prudential Seguros', description: 'App oficial para clientes da Prudential do Brasil: apólice e coberturas, beneficiários, pagamentos, extratos e acionamento do seguro em um só lugar.' },
+              { title: 'Vivara', description: 'App oficial da joalheria Vivara: navegação por coleções e presentes e compra de anéis, colares, pulseiras, relógios e brincos. Atuei nele na época da Kobe.' }
             ]
           },
           skills: {
@@ -297,7 +307,7 @@ i18n
               description: 'Atualmente disponível para projetos freelance e oportunidades full-time. Se você tem um projeto em mente ou quer apenas conversar sobre tecnologia mobile, adoraria ouvir de você.',
               followMe: 'Me siga'
             },
-            footer: '© 2025 João Carlos Peliçon Ramos. Desenvolvido com ❤️ usando React e Tailwind CSS.'
+            footer: '© 2026 João Carlos Peliçon Ramos. Desenvolvido com ❤️ usando React e Tailwind CSS.'
           }
         }
       }

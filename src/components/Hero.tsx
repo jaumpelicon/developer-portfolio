@@ -7,6 +7,7 @@ import { useFinePointer, useReducedMotion } from '../lib/hooks'
 import { KineticText } from '../motion/KineticText'
 import { Magnetic } from '../motion/Magnetic'
 import { FullStop } from './FullStop'
+import { Odometer } from '../motion/Odometer'
 
 const Hero3D = lazy(() => import('./Hero3D'))
 
@@ -53,9 +54,15 @@ export function Hero() {
   return (
     <section ref={sectionRef} id="home" className="mx-auto flex min-h-svh max-w-[1440px] flex-col justify-center gap-12 px-4 pt-24 pb-12 sm:px-8 lg:px-12">
       <motion.div style={reduced ? undefined : { scale, opacity }} className="origin-top-left">
-        <p className="rise mb-4 font-mono text-sm tracking-widest text-accent">{t('hero.greeting')}</p>
+        <p className="rise hud-label mb-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-accent">
+          {t('hero.greeting')}
+          <span className="flex items-center gap-2 text-accent-2">
+            <span className="size-2 animate-pulse bg-accent-2" />
+            {t('ui.queue')}
+          </span>
+        </p>
         <div ref={nameRef} className="relative">
-          <h1 className="relative text-[clamp(1.9rem,9.6vw,4rem)] sm:text-[clamp(4rem,10.4vw,9.25rem)] leading-[0.9] tracking-[-0.02em] uppercase">
+          <h1 className="relative text-[clamp(1.9rem,9.6vw,4rem)] sm:text-[clamp(4rem,10.4vw,9.25rem)] leading-[0.9] uppercase italic">
             <span className={`block whitespace-nowrap ${hidden}`}>
               <KineticText text={first} extrude={!use3d} interactive={!use3d} />
             </span>
@@ -90,8 +97,9 @@ export function Hero() {
           <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-mute">{t('hero.description')}</p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <Magnetic>
-              <a href="#projects" className="inline-flex h-12 items-center rounded-full bg-ink px-7 font-semibold text-paper transition-colors hover:bg-accent">
-                {t('hero.button')}
+              <a href="#projects" className="cut inline-flex h-16 flex-col justify-center bg-accent px-9 text-paper transition-colors hover:bg-ink">
+                <span className="text-lg font-extrabold uppercase italic leading-tight">{t('ui.play')}</span>
+                <span className="text-xs font-semibold">{t('hero.button')}</span>
               </a>
             </Magnetic>
             {[
@@ -100,17 +108,32 @@ export function Hero() {
               { icon: Mail, href: `mailto:${links.email}`, label: 'Email' },
             ].map(({ icon: Icon, href, label }) => (
               <Magnetic key={label} intensity={0.45}>
-                <a href={href} aria-label={label} target="_blank" rel="noreferrer" className="grid size-12 place-items-center rounded-full border border-rule bg-card transition-colors hover:border-accent hover:text-accent">
+                <a href={href} aria-label={label} target="_blank" rel="noreferrer" className="cut-sm grid size-12 place-items-center bg-card transition-colors hover:bg-accent hover:text-paper">
                   <Icon className="size-5" />
                 </a>
               </Magnetic>
             ))}
           </div>
         </div>
-        <a href="#about" className="rise flex items-end gap-2 text-sm font-semibold md:col-span-4 md:justify-self-end" style={{ animationDelay: '900ms' }}>
-          <ArrowDown className="size-4 animate-bounce text-accent" />
-          {t('ui.scroll')}
-        </a>
+        <div className="rise flex flex-col justify-end gap-4 md:col-span-4 lg:col-start-9" style={{ animationDelay: '900ms' }}>
+          <dl className="cut grid grid-cols-3 gap-4 border-l-4 border-accent bg-card/90 p-5">
+            {[
+              { label: t('ui.experience'), value: <Odometer value={6} suffix="+" /> },
+              { label: t('ui.downloads'), value: <Odometer value={100} suffix="k+" /> },
+              { label: t('ui.english'), value: 'B2' },
+            ].map((stat) => (
+              <div key={stat.label} className="flex flex-col-reverse justify-end gap-2">
+                <dt className="text-xs text-mute">{stat.label}</dt>
+                <dd className="text-3xl font-extrabold leading-none italic">{stat.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="text-sm italic text-mute">“{t('ui.motto')}”</p>
+          <a href="#about" className="hud-label flex items-center gap-2">
+            <ArrowDown className="size-4 animate-bounce text-accent" />
+            {t('ui.scroll')}
+          </a>
+        </div>
       </div>
     </section>
   )

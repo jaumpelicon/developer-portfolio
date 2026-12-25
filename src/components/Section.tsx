@@ -1,12 +1,21 @@
 import type { ReactNode } from 'react'
 import { motion } from 'motion/react'
+import { useTranslation } from 'react-i18next'
+import { sections } from '../content'
 import { KineticText } from '../motion/KineticText'
 
 export function Section({ id, title, subtitle, children }: { id: string; title: string; subtitle?: string; children: ReactNode }) {
+  const { t } = useTranslation()
+  const round = sections.indexOf(id as (typeof sections)[number]) + 1
+
   return (
     <section id={id} className="border-t border-rule">
       <div className="mx-auto max-w-[1440px] px-4 py-24 sm:px-8 md:py-32 lg:px-12">
-        <KineticText key={title} as="h2" text={title} width={112} className="block text-[clamp(2.5rem,6vw,5rem)] leading-[0.95] tracking-[-0.02em]" />
+        <p className="hud-label mb-4 flex items-center gap-3 text-accent">
+          <span className="cut-sm bg-accent px-3 py-1 text-paper">Round {round}</span>
+          {t(`ui.kicker.${id}`)}
+        </p>
+        <KineticText key={title} as="h2" text={title} width={75} className="block text-[clamp(2.5rem,7vw,6rem)] leading-[0.95] uppercase italic" />
         {subtitle && <p className="mt-5 max-w-[60ch] text-lg text-mute">{subtitle}</p>}
         <div className="mt-14">{children}</div>
       </div>

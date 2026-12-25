@@ -15,7 +15,7 @@ type Props = {
   className?: string
 }
 
-export function KineticText({ text, as: Tag = 'span', weight = 800, width = 100, offset = 0, extrude = true, interactive = true, className = '' }: Props) {
+export function KineticText({ text, as: Tag = 'span', weight = 800, width = 85, offset = 0, extrude = true, interactive = true, className = '' }: Props) {
   const ref = useRef<HTMLElement>(null)
   const reduced = useReducedMotion()
   const fine = useFinePointer()

@@ -9,18 +9,42 @@ export const links = {
 
 export const sections = ['about', 'skills', 'projects', 'contact'] as const
 
+const shot = (file: string) => `${import.meta.env.BASE_URL}projects/${file}`
+
 /** `key` é o índice do texto em projects.items no i18n (o 4 segue oculto). */
 export const projects = [
   {
+    key: 6,
+    image: shot('prudential-icon.jpg'),
+    screens: [shot('prudential-1.jpg'), shot('prudential-2.jpg'), shot('prudential-3.jpg')],
+    role: 'Sentinel',
+    technologies: ['Flutter', 'Swift', 'Kotlin', 'BLoC', 'Clean Architecture'],
+    live: 'https://apps.apple.com/br/app/prudential-seguros/id6736710765',
+    featured: true,
+  },
+  {
+    key: 7,
+    image: shot('vivara-icon.jpg'),
+    screens: [shot('vivara-1.jpg'), shot('vivara-2.jpg'), shot('vivara-3.jpg')],
+    role: 'Controller',
+    technologies: ['E-commerce', 'Multi-tenant', 'iOS', 'Android'],
+    live: 'https://apps.apple.com/br/app/vivara/id1049484217',
+    featured: true,
+  },
+  {
     key: 0,
-    image: 'https://upload.wikimedia.org/wikipedia/commons/b/b4/Rock_in_Rio_-_Madrid_2012.jpg',
+    image: shot('rock-in-rio-icon.jpg'),
+    screens: [shot('rock-in-rio-1.png'), shot('rock-in-rio-2.png'), shot('rock-in-rio-3.png')],
+    role: 'Duelist',
     technologies: ['Flutter', 'Bloc', 'Firebase', 'Google Maps', 'Push Notifications'],
     live: 'https://apps.apple.com/us/app/rock-in-rio/id1478184797',
     featured: true,
   },
   {
     key: 1,
-    image: 'https://s2-redeglobo.glbimg.com/zWlIzM0Il6Mt_69jYOpv5lPHliA=/0x0:2844x1582/924x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b58693ed41d04a39826739159bf600a0/internal_photos/bs/2025/u/c/JjB2OxSQSMlv8r98BV5w/captura-de-tela-2025-09-12-as-15.18.34.png',
+    image: shot('the-town-icon.jpg'),
+    screens: [shot('the-town-1.png'), shot('the-town-2.png'), shot('the-town-3.png')],
+    role: 'Initiator',
     technologies: ['Flutter', 'Clean Architecture', 'Bloc', 'GraphQL', 'Atomic Design'],
     live: 'https://apps.apple.com/us/app/the-town/id6446201849',
     featured: true,
@@ -28,6 +52,8 @@ export const projects = [
   {
     key: 2,
     image: 'https://images.sympla.com.br/60c3b139d32cd.png',
+    screens: [] as string[],
+    role: '',
     technologies: ['Flutter', 'Firebase', 'REST API', 'GetIt', 'GoRouter'],
     live: 'https://apps.apple.com/us/app/encontre-no-sesc/id6443436934',
     featured: false,
@@ -35,6 +61,8 @@ export const projects = [
   {
     key: 3,
     image: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/60/ed/c260ede4-93c8-e363-6d4e-374d835a601b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/230x0w.webp',
+    screens: [] as string[],
+    role: '',
     technologies: ['Flutter', 'MVVM', 'Firebase', 'Google Maps', 'WebSocket'],
     live: 'https://apps.apple.com/br/app/hubhouse/id6747359779',
     featured: false,
@@ -42,6 +70,8 @@ export const projects = [
   {
     key: 5,
     image: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/f6/ed/35f6ed6c-91cc-8cd7-b5bb-b349ceddeaec/meubilheteAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/230x0w.webp',
+    screens: [] as string[],
+    role: '',
     technologies: ['Flutter', 'Bloc', 'QR Code', 'Dio', 'Local Storage'],
     live: 'https://apps.apple.com/br/app/meu-bilhete-produtor/id6747603643',
     featured: false,
@@ -57,3 +87,6 @@ export const skillGroups = [
 ] as const
 
 export const tools = ['Flutter', 'Kotlin', 'Swift', 'Bloc', 'GetIt', 'GoRouter', 'Firebase', 'GraphQL', 'REST API', 'Dio', 'TypeScript', 'KMP']
+
+export const commerce = ['VTEX', 'Shopify', 'Magento', 'Multi-tenant', 'Cloud Commerce']
+export const ai = ['AI First', 'AI Fluency', 'Claude']

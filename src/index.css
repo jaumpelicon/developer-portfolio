@@ -9,41 +9,41 @@
   --color-accent: var(--accent);
   --color-accent-2: var(--accent-2);
   --color-accent-3: var(--accent-3);
-  --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Saira Variable', ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 :root {
   color-scheme: dark;
-  --bg: #050706;
-  --card: #0d1210;
-  --ink: #f1f5f2;
-  --mute: #96a39d;
-  --rule: #1f2a26;
-  --accent: #34d399;
-  --accent-2: #60a5fa;
-  --accent-3: #c084fc;
+  --bg: #090d14;
+  --card: #121a26;
+  --ink: #eef1ec;
+  --mute: #93a0b2;
+  --rule: #243044;
+  --accent: #ff5468;
+  --accent-2: #34d399;
+  --accent-3: #f2c96d;
 }
 :root[data-theme='light'] {
   color-scheme: light;
-  --bg: #f3f6f2;
+  --bg: #f1eee8;
   --card: #ffffff;
-  --ink: #0b1210;
-  --mute: #52615b;
-  --rule: #d3ddd7;
-  --accent: #047857;
-  --accent-2: #1d4ed8;
-  --accent-3: #7e22ce;
+  --ink: #101723;
+  --mute: #55606f;
+  --rule: #d6d0c5;
+  --accent: #c81f3a;
+  --accent-2: #047857;
+  --accent-3: #92600a;
 }
 :root[data-gold] {
-  --accent: #fbbf24;
-  --accent-2: #fde68a;
-  --accent-3: #f97316;
+  --accent: #ffd45e;
+  --accent-2: #fff0b0;
+  --accent-3: #ff9d3c;
 }
 :root[data-gold][data-theme='light'] {
-  --accent: #a16207;
-  --accent-2: #b45309;
-  --accent-3: #c2410c;
+  --accent: #8a5a00;
+  --accent-2: #a34d08;
+  --accent-3: #b03a0c;
 }
 
 html {
@@ -176,5 +176,35 @@ section[id] {
   }
   .kinetic[data-armed] [data-k] {
     opacity: 1;
+  }
+}
+
+/* HUD tático: cantos chanfrados, faixas e mira. */
+.cut {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+}
+.cut:focus-visible {
+  clip-path: none;
+}
+.cut-sm {
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+.cut-sm:focus-visible {
+  clip-path: none;
+}
+.hud-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+@media (hover: hover) and (pointer: fine) {
+  html[data-crosshair],
+  html[data-crosshair] a,
+  html[data-crosshair] button {
+    cursor: none;
+  }
+  html[data-crosshair] :is(input, textarea) {
+    cursor: text;
   }
 }

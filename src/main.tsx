@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client'
-import '@fontsource-variable/archivo/wdth.css'
+import '@fontsource-variable/saira/wdth.css'
 import './index.css'
 import './i18n'
 import App from './App'

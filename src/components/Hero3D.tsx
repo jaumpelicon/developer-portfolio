@@ -4,7 +4,7 @@ import { Box3, Group, Mesh } from 'three'
 import { TTFLoader } from 'three/examples/jsm/loaders/TTFLoader.js'
 import { Font } from 'three/examples/jsm/loaders/FontLoader.js'
 import { TextGeometry } from 'three/examples/jsm/geometries/TextGeometry.js'
-import fontUrl from '../assets/archivo-800.woff'
+import fontUrl from '../assets/saira-800.woff'
 import { cssColor, usePaletteKey } from '../lib/theme'
 
 /** Espaço extra em volta do nome para as letras caírem e girarem. */

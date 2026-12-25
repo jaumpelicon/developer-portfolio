@@ -4,8 +4,7 @@
   "private": true,
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
-    "@fontsource-variable/archivo": "^6.0.0",
-    "@fontsource/archivo": "^6.0.0",
+    "@fontsource-variable/saira": "^6.0.0",
     "@react-three/fiber": "^8.18.0",
     "canvas-confetti": "^1.9.4",
     "i18next": "^25.6.0",

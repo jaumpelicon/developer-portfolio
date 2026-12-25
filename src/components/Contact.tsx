@@ -7,7 +7,7 @@ import { unlock } from '../game/store'
 import { Magnetic } from '../motion/Magnetic'
 import { Reveal, Section } from './Section'
 
-const field = 'w-full rounded-xl border border-rule bg-paper px-4 py-3 transition-colors placeholder:text-mute/60 focus:border-accent disabled:opacity-50'
+const field = 'w-full border border-rule bg-paper px-4 py-3 transition-colors placeholder:text-mute/60 focus:border-accent disabled:opacity-50'
 
 export function Contact() {
   const { t } = useTranslation()
@@ -64,7 +64,7 @@ export function Contact() {
     <Section id="contact" title={t('contact.title')} subtitle={t('contact.subtitle')}>
       <div className="grid gap-12 lg:grid-cols-2">
         <Reveal>
-          <form onSubmit={submit} className="space-y-5 rounded-2xl border border-rule bg-card p-6 sm:p-8">
+          <form onSubmit={submit} className="cut space-y-5 border-t-4 border-accent bg-card p-6 sm:p-8">
             <h3 className="text-2xl font-bold">{t('contact.form.title')}</h3>
             <div className="grid gap-5 sm:grid-cols-2">
               {input('firstName')}
@@ -76,7 +76,7 @@ export function Contact() {
               <span className="mb-2 block text-mute">{t('contact.form.message')}</span>
               <textarea name="message" rows={5} required disabled={sending} placeholder={t('contact.form.messagePlaceholder')} className={`${field} resize-none`} />
             </label>
-            <button type="submit" disabled={sending} className="flex h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-accent font-semibold text-paper transition-transform hover:scale-[1.02] disabled:opacity-50">
+            <button type="submit" disabled={sending} className="cut flex h-12 w-full cursor-pointer items-center justify-center gap-2 uppercase italic bg-accent font-semibold text-paper transition-transform hover:scale-[1.02] disabled:opacity-50">
               <Send className={`size-4 ${sending ? 'animate-pulse' : ''}`} />
               {sending ? t('ui.sending') : t('contact.form.button')}
             </button>
@@ -106,7 +106,7 @@ export function Contact() {
           </ul>
 
           <Magnetic>
-            <button type="button" onClick={() => void copy()} className="inline-flex h-12 cursor-pointer items-center gap-2 rounded-full border border-rule px-6 font-semibold hover:border-accent">
+            <button type="button" onClick={() => void copy()} className="inline-flex h-12 cursor-pointer items-center gap-2 cut-sm bg-card px-6 font-semibold hover:border-accent">
               <Copy className="size-4" />
               <span aria-live="polite">{copied ? t('ui.copied') : t('ui.copy')}</span>
             </button>
@@ -121,7 +121,7 @@ export function Contact() {
                 { icon: Mail, href: `mailto:${links.email}`, label: 'Email' },
               ].map(({ icon: Icon, href, label }) => (
                 <Magnetic key={label} intensity={0.45}>
-                  <a href={href} aria-label={label} target="_blank" rel="noreferrer" className="grid size-12 place-items-center rounded-full border border-rule bg-card hover:border-accent hover:text-accent">
+                  <a href={href} aria-label={label} target="_blank" rel="noreferrer" className="cut-sm grid size-12 place-items-center bg-card hover:bg-accent hover:text-paper">
                     <Icon className="size-5" />
                   </a>
                 </Magnetic>

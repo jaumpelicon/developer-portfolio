@@ -47,7 +47,7 @@ export function Header() {
                     <span key={index} aria-hidden style={{ '--i': index } as CSSProperties}>{letter}</span>
                   ))}
                 </a>
-                {dot === id && <motion.span layoutId="nav-dot" className="absolute -bottom-2.5 left-1/2 -ml-[3px] size-1.5 rounded-full bg-accent" />}
+                {dot === id && <motion.span layoutId="nav-dot" className="absolute -bottom-2.5 left-0 right-0 h-0.5 -skew-x-12 bg-accent" />}
               </li>
             ))}
           </ul>
@@ -147,10 +147,10 @@ function Trophies() {
       {/* fora do header: o backdrop-filter dele prenderia o position: fixed */}
       {createPortal(<div role="status" className="pointer-events-none fixed right-4 bottom-4 z-50">
         {toast && (
-          <motion.div initial={{ opacity: 0, x: 60 }} animate={{ opacity: 1, x: 0 }} className="flex items-center gap-3 rounded-2xl border border-accent bg-card px-5 py-3 shadow-2xl">
+          <motion.div initial={{ opacity: 0, x: 60 }} animate={{ opacity: 1, x: 0 }} className="cut flex items-center gap-3 border-l-4 border-accent bg-card px-5 py-3 shadow-2xl">
             <Trophy className="size-5 text-accent" />
             <span>
-              <span className="block text-xs text-mute">{t('ui.unlocked')}</span>
+              <span className="hud-label block text-mute">João ⌖ {t('ui.unlocked')}</span>
               <span className="block font-semibold">{t(`ui.achievements.${toast}.title`)}</span>
             </span>
           </motion.div>

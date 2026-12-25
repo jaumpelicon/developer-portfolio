@@ -8,28 +8,37 @@ precision mediump float;
 uniform vec2 res, mouse;
 uniform float time, strength;
 uniform vec3 a, b;
+float line(vec2 g) {
+  vec2 d = abs(fract(g - 0.5) - 0.5);
+  return 1.0 - smoothstep(0.0, 0.025, min(d.x, d.y));
+}
 void main() {
-  vec2 uv = gl_FragCoord.xy / res;
   vec2 p = (gl_FragCoord.xy - 0.5 * res) / res.y;
-  float pull = 0.12 * exp(-3.0 * length(p - mouse));
   vec3 color = vec3(0.0);
+  // piso do mapa em perspectiva, andando na direção de quem olha
+  float depth = -0.08 - p.y;
   float alpha = 0.0;
-  for (int i = 0; i < 7; i++) {
-    float k = float(i);
-    float y = 0.34 * sin(p.x * (1.1 + k * 0.17) + time * (0.12 + k * 0.015) + k * 1.9)
-            + 0.12 * sin(p.x * 3.3 - time * 0.2 + k) + pull;
-    float glow = 0.0022 / (abs(p.y - y) + 0.004);
-    color += mix(a, b, k / 6.0) * glow;
-    alpha += glow;
+  if (depth > 0.0) {
+    vec2 g = vec2((p.x - mouse.x * 0.15) / depth, 0.6 / depth + time * 0.35) * 2.2;
+    float fade = smoothstep(0.0, 0.35, depth);
+    float l = line(g) * fade;
+    color += a * l;
+    alpha += l * 0.6;
   }
-  float fade = smoothstep(0.0, 0.35, uv.x) * smoothstep(1.0, 0.55, uv.x) * 0.7 + 0.3;
-  alpha = clamp(alpha * fade * strength, 0.0, 1.0);
-  gl_FragColor = vec4(color / max(alpha, 1.0) * fade * strength, alpha);
+  // radar seguindo o cursor
+  vec2 r = p - mouse;
+  float dist = length(r);
+  float ring = smoothstep(0.004, 0.0, abs(dist - fract(time * 0.25) * 0.7)) * (1.0 - fract(time * 0.25));
+  float sweep = pow(fract(atan(r.y, r.x) / 6.2832 - time * 0.2), 12.0) * smoothstep(0.35, 0.0, dist);
+  color += b * (ring + sweep * 0.6);
+  alpha += ring * 0.6 + sweep * 0.35;
+  alpha = clamp(alpha * strength, 0.0, 1.0);
+  gl_FragColor = vec4(color * strength, alpha);
 }`
 
 const rgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255) as [number, number, number]
 
-/** Fibras de luz em WebGL atrás da página. */
+/** Mapa tático em WebGL atrás da página: piso em grade e radar no cursor. */
 export function Background() {
   const ref = useRef<HTMLCanvasElement>(null)
   const palette = usePaletteKey()
@@ -56,7 +65,7 @@ export function Background() {
     const u = (name: string) => gl.getUniformLocation(program, name)
     gl.uniform3f(u('a'), ...rgb(cssColor('--accent')))
     gl.uniform3f(u('b'), ...rgb(cssColor('--accent-2')))
-    gl.uniform1f(u('strength'), palette.startsWith('light') ? 0.35 : 0.55)
+    gl.uniform1f(u('strength'), palette.startsWith('light') ? 0.35 : 0.45)
 
     const mouse = [0, 0]
     const onMove = (event: PointerEvent) => {
