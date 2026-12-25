@@ -20,6 +20,13 @@ i18n
       'en-US': {
         translation: {
           ui: {
+            timeline: [
+              { place: 'UFMS', role: 'B.Sc. in Computer Science', period: '2018 – 2022' },
+              { place: 'Jera Software', role: 'Fullstack Developer', period: 'Jul 2021 – Apr 2023' },
+              { place: 'Compass UOL', role: 'Mobile Developer', period: 'May 2023 – Feb 2024' },
+              { place: 'Kobe', role: 'Fullstack Developer, e-commerce', period: 'Feb 2024 – Jan 2025' },
+              { place: 'CI&T', role: 'Senior Software Engineer, Mobile', period: 'Feb 2025 – present' },
+            ],
             phone: 'Phone', location: 'Location', sending: 'Sending...',
             sent: 'Message sent successfully! 🎉', failed: 'Could not send the message. Please try again.',
             copy: 'Copy email', copied: 'Email copied!', scroll: 'Scroll to explore',
@@ -155,6 +162,13 @@ i18n
       'pt-BR': {
         translation: {
           ui: {
+            timeline: [
+              { place: 'UFMS', role: 'Faculdade: Ciência da Computação', period: '2018 – 2022' },
+              { place: 'Jera Software', role: 'Desenvolvedor Fullstack', period: 'jul 2021 – abr 2023' },
+              { place: 'Compass UOL', role: 'Desenvolvedor Mobile', period: 'mai 2023 – fev 2024' },
+              { place: 'Kobe', role: 'Desenvolvedor Fullstack, e-commerce', period: 'fev 2024 – jan 2025' },
+              { place: 'CI&T', role: 'Engenheiro de Software Sênior, Mobile', period: 'fev 2025 – atual' },
+            ],
             phone: 'Telefone', location: 'Localização', sending: 'Enviando...',
             sent: 'Mensagem enviada com sucesso! 🎉', failed: 'Erro ao enviar mensagem. Tente novamente.',
             copy: 'Copiar email', copied: 'Email copiado!', scroll: 'Role para explorar',

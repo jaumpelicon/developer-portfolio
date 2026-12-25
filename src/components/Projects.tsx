@@ -14,6 +14,11 @@ const others = projects.filter((p) => !p.featured)
 // repetidos para o cilindro ficar cheio
 const faces = [...others, ...others]
 
+const curtain = {
+  hidden: { clipPath: 'inset(100% 0 0 0)', scale: 1.15 },
+  shown: { clipPath: 'inset(0% 0 0 0)', scale: 1, transition: { duration: 1.1, ease: [0.2, 0.7, 0.1, 1] as const } },
+}
+
 const seen = new Set<number>()
 function markSeen(key: number) {
   seen.add(key)
@@ -109,11 +114,12 @@ function Featured({ project, delay }: { project: Project; delay: number }) {
     <Reveal delay={delay}>
       <motion.article onViewportEnter={() => markSeen(project.key)} viewport={{ amount: 0.6 }} className="group flex h-full flex-col gap-5">
         <Tilt degrees={7}>
-          <a href={project.live} target="_blank" rel="noreferrer" className="block aspect-[16/10] overflow-hidden rounded-2xl bg-card">
-            <motion.div className="h-full" initial={{ clipPath: 'inset(100% 0 0 0)', scale: 1.15 }} whileInView={{ clipPath: 'inset(0% 0 0 0)', scale: 1 }} viewport={{ once: true }} transition={{ duration: 1.1, ease: [0.2, 0.7, 0.1, 1] }}>
+          <motion.a href={project.live} target="_blank" rel="noreferrer" initial="hidden" whileInView="shown" viewport={{ once: true }} className="block aspect-[16/10] overflow-hidden rounded-2xl bg-card">
+            {/* quem observa a tela é o link: um elemento recortado em 100% nunca conta como visível */}
+            <motion.div className="h-full" variants={curtain}>
               <Cover src={project.image} alt={text.title} />
             </motion.div>
-          </a>
+          </motion.a>
         </Tilt>
         <KineticText as="h3" text={text.title} weight={700} className="text-3xl md:text-4xl" />
         <p className="leading-relaxed text-mute">{text.description}</p>

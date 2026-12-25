@@ -9,8 +9,6 @@ export const links = {
 
 export const sections = ['about', 'skills', 'projects', 'contact'] as const
 
-export const companies = ['CI&T', 'Compass UOL', 'Jera Software']
-
 /** `key` é o índice do texto em projects.items no i18n (o 4 segue oculto). */
 export const projects = [
   {

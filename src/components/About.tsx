@@ -2,7 +2,6 @@ import { useRef } from 'react'
 import { motion, useScroll } from 'motion/react'
 import { Code, Coffee, Lightbulb, Users } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { companies } from '../content'
 import { Odometer } from '../motion/Odometer'
 import { Tilt } from '../motion/Tilt'
 import { Reveal, Section } from './Section'
@@ -12,7 +11,7 @@ const icons = [Code, Lightbulb, Users, Coffee]
 export function About() {
   const { t } = useTranslation()
   const listRef = useRef<HTMLOListElement>(null)
-  const { scrollYProgress } = useScroll({ target: listRef, offset: ['start 80%', 'end 55%'] })
+  const { scrollYProgress } = useScroll({ target: listRef, offset: ['start 85%', 'end 85%'] })
   const features = t('about.features', { returnObjects: true }) as { title: string; description: string }[]
   const stats = [
     { value: 6, suffix: '+', label: t('ui.experience') },
@@ -38,10 +37,12 @@ export function About() {
           <ol ref={listRef} className="relative space-y-8 pl-8">
             <span aria-hidden className="absolute top-2 bottom-2 left-[5px] w-px bg-rule" />
             <motion.span aria-hidden style={{ scaleY: scrollYProgress }} className="absolute top-2 bottom-2 left-[5px] w-px origin-top bg-accent" />
-            {['UFMS', ...companies].map((place) => (
-              <motion.li key={place} className="relative text-3xl font-bold" initial={{ opacity: 0.25 }} whileInView={{ opacity: 1 }} viewport={{ margin: '0px 0px -30% 0px', once: true }}>
-                <span aria-hidden className="absolute top-1/2 -left-8 size-[11px] -translate-y-1/2 rounded-full bg-accent" />
-                {place}
+            {(t('ui.timeline', { returnObjects: true }) as { place: string; role: string; period: string }[]).map((step) => (
+              <motion.li key={step.place} className="relative" initial={{ opacity: 0.25 }} whileInView={{ opacity: 1 }} viewport={{ margin: '0px 0px -15% 0px', once: true }}>
+                <span aria-hidden className="absolute top-3 -left-8 size-[11px] rounded-full bg-accent" />
+                <p className="font-mono text-xs text-mute">{step.period}</p>
+                <h4 className="text-2xl font-bold">{step.place}</h4>
+                <p className="text-sm text-mute">{step.role}</p>
               </motion.li>
             ))}
           </ol>
