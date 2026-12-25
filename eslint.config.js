@@ -1,18 +1,13 @@
-const globals = require("globals");
-const tseslint = require("typescript-eslint");
-const pluginReactConfig = require("eslint-plugin-react/configs/recommended.js");
+const globals = require('globals')
+const tseslint = require('typescript-eslint')
+const hooks = require('eslint-plugin-react-hooks')
 
 module.exports = [
-  {
-    languageOptions: {
-      globals: globals.browser,
-    },
-  },
   ...tseslint.configs.recommended,
-  pluginReactConfig,
   {
-    rules: {
-      "react/react-in-jsx-scope": "off",
-    },
+    files: ['src/**/*.{ts,tsx}'],
+    languageOptions: { globals: globals.browser },
+    plugins: { 'react-hooks': hooks },
+    rules: { 'react-hooks/rules-of-hooks': 'error', 'react-hooks/exhaustive-deps': 'warn' },
   },
-];
+]

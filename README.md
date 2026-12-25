@@ -9,24 +9,17 @@ Este repositório contém o código-fonte do meu portfólio pessoal, que também
 Este portfólio não é apenas uma lista de projetos; é um projeto em si. O design foi cuidadosamente planejado no Figma e implementado do zero para demonstrar minhas competências em todo o ciclo de vida do desenvolvimento de front-end, desde a concepção da UI/UX até o deploy.
 
 ### Destaques do Projeto:
-*   **Design Moderno e Responsivo:** Interface elegante que se adapta perfeitamente a desktops, tablets e dispositivos móveis.
-*   **Arquitetura baseada em Componentes:** Construído com React e TypeScript, utilizando componentes reutilizáveis e de alta qualidade da biblioteca Radix UI.
-*   **Internacionalização (i18n):** Suporte para múltiplos idiomas (inglês e português) para alcançar um público mais amplo.
-*   **Interatividade:** Animações e elementos interativos para uma experiência de usuário mais rica e engajadora.
+*   **Nome em 3D:** as letras caem, quicam e reagem ao cursor, e o ponto final pode ser solto pela tela.
+*   **Tipografia cinética:** títulos que ganham peso, largura e volume.
+*   **Projetos:** galeria 3D arrastável e lista com prévia que segue o cursor.
+*   **Conquistas:** seis escondidas pelo site, com um modo dourado para quem encontrar todas.
+*   **Português e inglês, tema claro e escuro**, com respeito à preferência de movimento reduzido.
 
 ## 🛠️ Tecnologias Utilizadas
 
-Este projeto foi construído com um stack de tecnologias modernas e robustas, focadas em performance e escalabilidade:
+React, TypeScript, Vite, Tailwind CSS 4, Motion, three.js com React Three Fiber, i18next e EmailJS.
 
-*   **Linguagem:** TypeScript
-*   **Framework:** React
-*   **Build Tool:** Vite
-*   **Estilização:** Tailwind CSS
-*   **Componentes UI:** Radix UI (para componentes acessíveis e não estilizados)
-*   **Internacionalização:** i18next
-*   **Formulários:** React Hook Form
-*   **Visualização de Dados:** Recharts
-*   **Linting:** ESLint
+O deploy no GitHub Pages é automático: todo push na `main` passa por lint, verificação de tipos e build no GitHub Actions antes de ser publicado.
 
 ##  rodando o projeto localmente
 

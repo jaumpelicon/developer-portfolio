@@ -7,6 +7,10 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <script>
+      try { document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark" } catch { document.documentElement.dataset.theme = "dark" }
+    </script>
+
     <title>Mobile Developer | Pelicodas</title>
 
     <!-- Meta tags para SEO -->
@@ -32,7 +36,7 @@
       property="og:description"
       content="Portfólio profissional de desenvolvimento mobile"
     />
-    <meta property="og:image" content="/virtual-reality.png" />
+    <meta property="og:image" content="https://jaumpelicon.github.io/developer-portfolio/virtual-reality.png" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -41,7 +45,7 @@
       name="twitter:description"
       content="Desenvolvedor Mobile especializado em Flutter, Android e iOS"
     />
-    <meta name="twitter:image" content="/virtual-reality.png" />
+    <meta name="twitter:image" content="https://jaumpelicon.github.io/developer-portfolio/virtual-reality.png" />
   </head>
 
   <body>

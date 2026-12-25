@@ -1,24 +1,42 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
-import LanguageDetector from 'i18next-browser-languagedetector'; // ← ESTAVA FALTANDO ISSO!
+import LanguageDetector from 'i18next-browser-languagedetector';
 
 i18n
-  .use(LanguageDetector) // ← Agora funciona porque foi importado
+  .use(LanguageDetector)
   .use(initReactI18next)
   .init({
-    debug: true, // Deixe true para ver logs no console
     fallbackLng: 'pt-BR',
     interpolation: {
       escapeValue: false,
     },
     detection: {
-      order: ['localStorage', 'navigator'], // Ordem de detecção
-      caches: ['localStorage'], // Salva preferência no localStorage
-      lookupLocalStorage: 'i18nextLng', // Chave no localStorage
+      order: ['localStorage', 'navigator'],
+      caches: ['localStorage'],
+      lookupLocalStorage: 'i18nextLng',
+      convertDetectedLanguage: (lng: string) => (lng.startsWith('en') ? 'en-US' : 'pt-BR'),
     },
     resources: {
       'en-US': {
         translation: {
+          ui: {
+            phone: 'Phone', location: 'Location', sending: 'Sending...',
+            sent: 'Message sent successfully! 🎉', failed: 'Could not send the message. Please try again.',
+            copy: 'Copy email', copied: 'Email copied!', scroll: 'Scroll to explore',
+            journey: 'Journey', experience: 'years of experience', downloads: 'Rock in Rio downloads', apps: 'apps in the portfolio',
+            sphere: '3D gallery', list: 'List', drag: 'Drag to spin', store: 'App Store', code: 'GitHub', previous: 'Previous', next: 'Next',
+            theme: 'Toggle theme', language: 'Mudar para português', top: 'Back to top',
+            dot: 'Release the full stop', catch: 'Catch the full stop',
+            trophies: 'Achievements', unlocked: 'Achievement unlocked', hint: 'There are {{count}} hidden achievements here. Unlock all of them for the golden mode.', gold: 'Golden mode unlocked!',
+            achievements: {
+              explorer: { title: 'Explorer', hint: 'Reach the end of the site' },
+              dot: { title: 'Full stop', hint: 'Catch the bouncing dot' },
+              curator: { title: 'Curator', hint: 'Look at every project' },
+              polyglot: { title: 'Polyglot', hint: 'Switch the language' },
+              daynight: { title: 'Day and night', hint: 'Switch the theme' },
+              contact: { title: 'Let\'s talk', hint: 'Copy my email' }
+            }
+          },
           nav: {
             home: 'Home',
             about: 'About',
@@ -136,6 +154,24 @@ i18n
       },
       'pt-BR': {
         translation: {
+          ui: {
+            phone: 'Telefone', location: 'Localização', sending: 'Enviando...',
+            sent: 'Mensagem enviada com sucesso! 🎉', failed: 'Erro ao enviar mensagem. Tente novamente.',
+            copy: 'Copiar email', copied: 'Email copiado!', scroll: 'Role para explorar',
+            journey: 'Trajetória', experience: 'anos de experiência', downloads: 'downloads no Rock in Rio', apps: 'apps no portfólio',
+            sphere: 'Galeria 3D', list: 'Lista', drag: 'Arraste para girar', store: 'App Store', code: 'GitHub', previous: 'Anterior', next: 'Próximo',
+            theme: 'Alternar tema', language: 'Switch to English', top: 'Voltar ao topo',
+            dot: 'Soltar o ponto final', catch: 'Pegar o ponto final',
+            trophies: 'Conquistas', unlocked: 'Conquista desbloqueada', hint: 'Há {{count}} conquistas escondidas aqui. Desbloqueie todas para ganhar o modo dourado.', gold: 'Modo dourado liberado!',
+            achievements: {
+              explorer: { title: 'Explorador', hint: 'Chegue ao fim do site' },
+              dot: { title: 'Ponto final', hint: 'Pegue o ponto que quica' },
+              curator: { title: 'Curador', hint: 'Veja todos os projetos' },
+              polyglot: { title: 'Poliglota', hint: 'Troque o idioma' },
+              daynight: { title: 'Dia e noite', hint: 'Troque o tema' },
+              contact: { title: 'Vamos conversar', hint: 'Copie meu email' }
+            }
+          },
           nav: {
             home: 'Início',
             about: 'Sobre',
@@ -253,5 +289,10 @@ i18n
       }
     }
   });
+
+
+const syncLang = (lng: string) => { document.documentElement.lang = lng; };
+syncLang(i18n.language);
+i18n.on('languageChanged', syncLang);
 
 export default i18n;
