@@ -27,7 +27,7 @@ i18n
               { place: 'Kobe', role: 'Fullstack Developer, e-commerce', period: 'Feb 2024 – Jan 2025', rank: 'Elite', note: 'Multi-tenant e-commerce on VTEX, Shopify and Magento: many stores and brands, one code base. Vivara app.' },
               { place: 'CI&T', role: 'Senior Software Engineer, Mobile', period: 'Feb 2025 – present', rank: 'Legend', note: 'Promoted to Senior in under a year. Technical leadership, mentoring, code reviews and architecture decisions.' },
             ],
-            phone: 'Phone', location: 'Location', sending: 'Sending...',
+            visit: 'Visit site', phone: 'Phone', location: 'Location', sending: 'Sending...',
             sent: 'Message sent successfully! 🎉', failed: 'Could not send the message. Please try again.',
             copy: 'Copy email', copied: 'Email copied!', scroll: 'Scroll to explore',
             journey: 'Journey', experience: 'years of experience', downloads: 'Rock in Rio downloads', apps: 'apps in the portfolio',
@@ -36,7 +36,7 @@ i18n
             dot: 'Release the full stop', catch: 'Catch the full stop',
             trophies: 'Achievements', unlocked: 'Achievement unlocked', hint: 'There are {{count}} hidden achievements here. Unlock all of them for the golden mode.', gold: 'Radiant mode unlocked!',
             kicker: { about: 'Player profile', skills: 'Loadout', projects: 'Agent select', contact: 'Join the squad' },
-            play: 'Start match', queue: 'In queue: open to freelance and full-time', motto: 'Better than yesterday, worse than tomorrow.', history: 'Match history', current: 'Live match', lock: 'Lock in', select: 'Choose your agent (keys 1 to 4)', commerce: 'E-commerce', ai: 'AI', medals: 'Medals', english: 'English B2',
+            play: 'Start match', queue: 'In queue: open to freelance and full-time', motto: 'Better than yesterday, worse than tomorrow.', history: 'Match history', current: 'Live match', lock: 'Lock in', select: 'Choose your agent (keys 1 to 3)', commerce: 'E-commerce', ai: 'AI', medals: 'Medals', english: 'English B2',
             medalList: ['MBA Full-stack Software Engineering, Rocketseat (2024 – 2025)', 'AI Fluency: Framework & Foundations', 'Claude 101', 'National meeting of the Tutorial Education Program (PET)'],
             achievements: {
               explorer: { title: 'Explorer', hint: 'Reach the end of the site' },
@@ -96,15 +96,15 @@ i18n
             items: [
               {
                 title: 'Rock in Rio',
-                description: 'Official app for the world\'s largest music festival. Developed for iOS and Android with Flutter, including a complete lineup, personalized schedule, interactive festival map, show notifications, and social media integration. Over 100k downloads.',
+                description: 'Official app for the world\'s largest music festival. Developed for iOS and Android with Flutter, including a complete lineup, personalized schedule, interactive festival map, show notifications, and social media integration. Over 100k downloads. Worked on it at Jera.',
               },
               {
                 title: 'The Town',
                 description: 'Official application for The Town São Paulo festival. Modern interface with lineup visualization, ticket purchase, personalized show schedule, event map, and accessibility features. Clean Architecture with unit tests.',
               },
               {
-                title: 'SESC MS',
-                description: 'Application for SESC Mato Grosso do Sul for managing cultural, sports, and educational activities. Includes event schedule, activity registration, digital membership card, and personalized notifications.',
+                title: 'Veloe',
+                description: 'App for the Veloe toll and parking tag: IPVA, licensing and fine payments, statements, tag management and the Veloe benefits club. Worked on it at Compass UOL.',
               },
               {
                 title: 'HubHouse',
@@ -118,8 +118,9 @@ i18n
                 title: 'Ticketing System',
                 description: 'Platform for selling and validating event tickets. Dynamic QR Code, offline validation, access control, real-time reports, and integration with payment gateways.',
               },
-              { title: 'Prudential Seguros', description: 'Official app for Prudential Brazil customers: policy and coverage details, beneficiaries, payments, statements and claims, all in one place.' },
-              { title: 'Vivara', description: 'Official app of Vivara, a reference jewelry brand: browse collections and gift options and buy rings, necklaces, bracelets, watches and earrings. Worked on it at Kobe.' }
+              { title: 'Prudential Seguros', description: 'Official app for Prudential Brazil customers: policy and coverage details, beneficiaries, payments, statements and claims, all in one place. Working on it at CI&T.' },
+              { title: 'Vivara', description: 'Official app of Vivara, a reference jewelry brand: browse collections and gift options and buy rings, necklaces, bracelets, watches and earrings. Worked on it at Kobe.' },
+              { title: 'Dinalícia', description: 'Website and sales system for a sweets shop in Ponta Porã: catalog, cart with orders sent through WhatsApp, delivery, discounts and an admin panel. I am the owner: designed, built and maintained entirely by me.' }
             ]
           },
           skills: {
@@ -174,7 +175,7 @@ i18n
               { place: 'Kobe', role: 'Desenvolvedor Fullstack, e-commerce', period: 'fev 2024 – jan 2025', rank: 'Elite', note: 'E-commerce multi-tenant em VTEX, Shopify e Magento: várias lojas e marcas numa só base de código. App da Vivara.' },
               { place: 'CI&T', role: 'Engenheiro de Software Sênior, Mobile', period: 'fev 2025 – atual', rank: 'Lenda', note: 'Promovido a Sênior em menos de um ano. Liderança técnica, mentoria, code reviews e decisões de arquitetura.' },
             ],
-            phone: 'Telefone', location: 'Localização', sending: 'Enviando...',
+            visit: 'Visitar site', phone: 'Telefone', location: 'Localização', sending: 'Enviando...',
             sent: 'Mensagem enviada com sucesso! 🎉', failed: 'Erro ao enviar mensagem. Tente novamente.',
             copy: 'Copiar email', copied: 'Email copiado!', scroll: 'Role para explorar',
             journey: 'Trajetória', experience: 'anos de experiência', downloads: 'downloads no Rock in Rio', apps: 'apps no portfólio',
@@ -183,7 +184,7 @@ i18n
             dot: 'Soltar o ponto final', catch: 'Pegar o ponto final',
             trophies: 'Conquistas', unlocked: 'Conquista desbloqueada', hint: 'Há {{count}} conquistas escondidas aqui. Desbloqueie todas para ganhar o modo dourado.', gold: 'Modo Radiante liberado!',
             kicker: { about: 'Perfil do jogador', skills: 'Arsenal', projects: 'Seleção de agente', contact: 'Chama pro squad' },
-            play: 'Iniciar partida', queue: 'Na fila: aberto a freelas e full-time', motto: 'Melhor do que ontem, pior do que amanhã.', history: 'Histórico de partidas', current: 'Partida em andamento', lock: 'Travar', select: 'Escolha seu agente (teclas 1 a 4)', commerce: 'E-commerce', ai: 'IA', medals: 'Medalhas', english: 'Inglês B2',
+            play: 'Iniciar partida', queue: 'Na fila: aberto a freelas e full-time', motto: 'Melhor do que ontem, pior do que amanhã.', history: 'Histórico de partidas', current: 'Partida em andamento', lock: 'Travar', select: 'Escolha seu agente (teclas 1 a 3)', commerce: 'E-commerce', ai: 'IA', medals: 'Medalhas', english: 'Inglês B2',
             medalList: ['MBA em Engenharia de Software Full-stack, Rocketseat (2024 – 2025)', 'AI Fluency: Framework & Foundations', 'Claude 101', 'Encontro Nacional do Programa de Educação Tutorial (PET)'],
             achievements: {
               explorer: { title: 'Explorador', hint: 'Chegue ao fim do site' },
@@ -243,15 +244,15 @@ i18n
             items: [
               {
                 title: 'Rock in Rio',
-                description: 'App oficial do maior festival de música do mundo. Desenvolvido para iOS e Android com Flutter, incluindo lineup completo, agenda personalizada, mapa interativo do festival, notificações de shows e integração com redes sociais. Mais de 100k downloads.',
+                description: 'App oficial do maior festival de música do mundo. Desenvolvido para iOS e Android com Flutter, incluindo lineup completo, agenda personalizada, mapa interativo do festival, notificações de shows e integração com redes sociais. Mais de 100k downloads. Atuei nele na Jera.',
               },
               {
                 title: 'The Town',
                 description: 'Aplicativo oficial do festival The Town São Paulo. Interface moderna com visualização de lineup, compra de ingressos, agenda de shows personalizada, mapa do evento e recursos de acessibilidade. Arquitetura Clean com testes unitários.',
               },
               {
-                title: 'SESC MS',
-                description: 'Aplicativo do SESC Mato Grosso do Sul para gestão de atividades culturais, esportivas e educacionais. Inclui agenda de eventos, inscrições em atividades, carteirinha digital e notificações personalizadas.',
+                title: 'Veloe',
+                description: 'App da tag de pedágio e estacionamento Veloe: pagamento de IPVA, licenciamento e multas, extratos, gestão de tags e clube de vantagens. Atuei nele na Compass UOL.',
               },
               {
                 title: 'HubHouse',
@@ -265,8 +266,9 @@ i18n
                 title: 'Sistema de Ingressos',
                 description: 'Plataforma de venda e validação de ingressos para eventos. QR Code dinâmico, validação offline, controle de acesso, relatórios em tempo real e integração com gateways de pagamento.',
               },
-              { title: 'Prudential Seguros', description: 'App oficial para clientes da Prudential do Brasil: apólice e coberturas, beneficiários, pagamentos, extratos e acionamento do seguro em um só lugar.' },
-              { title: 'Vivara', description: 'App oficial da joalheria Vivara: navegação por coleções e presentes e compra de anéis, colares, pulseiras, relógios e brincos. Atuei nele na época da Kobe.' }
+              { title: 'Prudential Seguros', description: 'App oficial para clientes da Prudential do Brasil: apólice e coberturas, beneficiários, pagamentos, extratos e acionamento do seguro em um só lugar. Atuo nele na CI&T.' },
+              { title: 'Vivara', description: 'App oficial da joalheria Vivara: navegação por coleções e presentes e compra de anéis, colares, pulseiras, relógios e brincos. Atuei nele na época da Kobe.' },
+              { title: 'Dinalícia', description: 'Site e sistema de vendas de uma loja de doces de Ponta Porã: cardápio, carrinho com pedido pelo WhatsApp, entrega, descontos e painel administrativo. Sou o owner: todo o projeto e o sistema foram feitos e são mantidos por mim.' }
             ]
           },
           skills: {

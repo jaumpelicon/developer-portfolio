@@ -22,7 +22,7 @@
 ## 🕹️ Os rounds
 
 ### Seleção de agente
-Os projetos em destaque viram agentes. Escolha com o mouse ou pelas teclas **1 a 4** e clique em **Travar** para abrir na loja.
+Os projetos em destaque viram agentes. Escolha com o mouse ou pelas teclas **1 a 3** e clique em **Travar** para abrir na loja.
 
 <img src="docs/screenshots/agentes.jpg" alt="Seleção de agente com o app Prudential Seguros" width="100%">
 

@@ -12,8 +12,8 @@ import { Section } from './Section'
 
 const agents = projects.filter((p) => p.featured)
 const others = projects.filter((p) => !p.featured)
-// repetidos para o cilindro ficar cheio
-const faces = [...others, ...others]
+// com poucos projetos, repete para o cilindro ficar cheio
+const faces = others.length < 5 ? [...others, ...others] : others
 
 const seen = new Set<number>()
 function markSeen(key: number) {
@@ -81,7 +81,7 @@ function Links({ project }: { project: Project }) {
   return (
     <div className="flex gap-3 text-sm font-semibold">
       <a href={project.live} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 cut-sm bg-ink px-4 py-2 text-paper hover:bg-accent">
-        {t('ui.store')} <ArrowUpRight className="size-4" />
+        {t(project.live.includes('apps.apple.com') ? 'ui.store' : 'ui.visit')} <ArrowUpRight className="size-4" />
       </a>
       <a href={links.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 cut-sm bg-rule px-4 py-2 hover:bg-accent hover:text-paper">
         <Github className="size-4" /> {t('ui.code')}
@@ -100,7 +100,7 @@ function Tags({ items }: { items: string[] }) {
   )
 }
 
-/** Seleção de agente: escolha no elenco (ou teclas 1 a 4) e trave para abrir na loja. */
+/** Seleção de agente: escolha no elenco (ou teclas 1 a 3) e trave para abrir na loja. */
 function AgentSelect() {
   const { t } = useTranslation()
   const text = useProjectText()
